@@ -1,6 +1,10 @@
 {
+  "latest_version": "2.2.4",
+  "release_date": "25/11/2026",
+  "download_url": "https://github.com/yprojek25-ai/app-undian/releases/download/v2.2.4/Setup_Sistem_Undian_VPRO_v2.2.4.exe",
+  "changelog": "Pembaruan tema tampilan baru (topbar putih bersih dengan gradasi biru-emas), penambahan tombol validasi massal TIDAK SAH SEMUA dengan animasi broadcast real-time, perbaikan lisensi saat update, dan pembersihan otomatis file instalasi lama."
   "latest_version": "2.3.0",
   "release_date": "07/12/2026",
   "download_url": "https://github.com/yprojek25-ai/app-undian/releases/download/v2.3.0/Setup_Sistem_Undian_VPRO_v2.3.0.exe",
-  "changelog": "v2.3.0: (1) Perbaikan sinkronisasi animasi undian real-time di akun View/Juri, (2) Statistik jumlah data masuk & pencarian status SAH/TIDAK SAH dengan penguncian otomatis peserta yang sudah SAH maupun TIDAK SAH agar tidak bisa ikut lagi, (3) Daftar IP & nama perangkat yang konek ke IP lokal dengan fitur Logout Paksa & Blokir IP permanen, (4) Dukungan input hadiah dengan nama sama berkali-kali untuk putaran per sesi, (5) Penghapusan total sistem lisensi/aktivasi, dan (6) Optimasi build bersih anti-false-positive (tanpa UPX, tanpa wmic/powershell/winreg, dengan metadata PE VersionInfo)."
+  "changelog": "v2.3.0: (1) Animasi perayaan PEMENANG SAH & TIDAK SAH real-time sinkron ke seluruh layar (Operator, View/Juri, HDMI, NDI, Spout, V-Cam), (2) Tombol Duplikat Hadiah (beserta desain) & Move/Urutkan Rundown (Naik/Turun + Drag & Drop), (3) Perbaikan teks NDI auto-fit di dalam kapsul & stabilitas anti-crash saat dibuka dengan vMix, (4) Sinkronisasi animasi undian real-time di akun View/Juri, (5) Statistik jumlah data masuk & pencarian status SAH/TIDAK SAH dengan penguncian peserta sudah keluar, (6) Daftar IP & device LAN + Logout Paksa + Blokir IP permanen, (7) Input hadiah bernama sama berkali-kali per sesi, (8) Penghapusan penuh lisensi & optimasi build bersih."
 }
