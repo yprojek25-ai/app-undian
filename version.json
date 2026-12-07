@@ -1,6 +1,6 @@
 {
-  "latest_version": "2.2.4",
-  "release_date": "25/11/2026",
-  "download_url": "https://github.com/yprojek25-ai/app-undian/releases/download/v2.2.4/Setup_Sistem_Undian_VPRO_v2.2.4.exe",
-  "changelog": "Pembaruan tema warna biru-emas (#ffffff, #fbb040, #ffca07, #5fc8f1, #144798, #2b3990) dan penambahan tombol validasi massal TIDAK SAH SEMUA."
+  "latest_version": "2.3.0",
+  "release_date": "07/12/2026",
+  "download_url": "https://github.com/yprojek25-ai/app-undian/releases/download/v2.3.0/Setup_Sistem_Undian_VPRO_v2.3.0.exe",
+  "changelog": "v2.3.0: (1) Perbaikan sinkronisasi animasi undian real-time di akun View/Juri, (2) Statistik jumlah data masuk & pencarian status SAH/TIDAK SAH dengan penguncian otomatis peserta yang sudah SAH maupun TIDAK SAH agar tidak bisa ikut lagi, (3) Daftar IP & nama perangkat yang konek ke IP lokal dengan fitur Logout Paksa & Blokir IP permanen, (4) Dukungan input hadiah dengan nama sama berkali-kali untuk putaran per sesi, (5) Penghapusan total sistem lisensi/aktivasi, dan (6) Optimasi build bersih anti-false-positive (tanpa UPX, tanpa wmic/powershell/winreg, dengan metadata PE VersionInfo)."
 }
