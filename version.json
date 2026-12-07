@@ -1,8 +1,4 @@
 {
-  "latest_version": "2.2.4",
-  "release_date": "25/11/2026",
-  "download_url": "https://github.com/yprojek25-ai/app-undian/releases/download/v2.2.4/Setup_Sistem_Undian_VPRO_v2.2.4.exe",
-  "changelog": "Pembaruan tema tampilan baru (topbar putih bersih dengan gradasi biru-emas), penambahan tombol validasi massal TIDAK SAH SEMUA dengan animasi broadcast real-time, perbaikan lisensi saat update, dan pembersihan otomatis file instalasi lama."
   "latest_version": "2.3.0",
   "release_date": "07/12/2026",
   "download_url": "https://github.com/yprojek25-ai/app-undian/releases/download/v2.3.0/Setup_Sistem_Undian_VPRO_v2.3.0.exe",
